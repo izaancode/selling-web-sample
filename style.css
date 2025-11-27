@@ -1,0 +1,210 @@
+.logo-dot {
+    color: #ff6a00;
+}
+
+.nav-link {
+    font-size: 16px;
+    color: #000;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ff6a00;
+}
+
+.active-link {
+    color: #ff6a00 !important;
+    font-weight: 500;
+}
+
+.hero-section {
+    background: url("https://plus.unsplash.com/premium_photo-1683141052679-942eb9e77760?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2hvcHBpbmd8ZW58MHx8MHx8fDA%3D") no-repeat center center/cover fixed;
+    width: 100%;
+    min-height: 100vh;
+    padding: 120px 0;
+}
+
+.btn-custom {
+    transition: 0.3s ease-in-out;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.btn-custom:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+    background-color: black;
+    color: white;
+}
+
+.product-card {
+    text-align: center;
+    padding: 20px;
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.star-rating {
+    color: gold;
+}
+
+.btn-custom {
+    margin-top: 10px;
+}
+
+.service-card {
+    text-align: center;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+    font-size: 40px;
+    color: #FF7043;
+}
+
+.service-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.service-description {
+    font-size: 14px;
+    color: #777;
+    margin: 10px 0;
+}
+
+.btn-learn-more {
+    margin-top: 10px;
+    color: #FF7043;
+    font-weight: 600;
+    border: none;
+    background: none;
+    text-decoration: underline;
+}
+
+.team-section {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.team-section h2 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.team-card {
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.team-card:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.team-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    margin: 0 10px;
+    font-size: 18px;
+    color: #333;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #FF7043; 
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.footer {
+    background-color: #f8f9fa;
+    padding: 40px 0;
+    margin-top: 40px;
+}
+
+.footer .footer-logo {
+    font-size: 16px;
+    color: #333;
+}
+
+.footer h5 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer p {
+    color: #777;
+    font-size: 14px;
+}
+
+.footer .social-icons a {
+    margin-right: 15px;
+    font-size: 18px;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.footer .social-icons a:hover {
+    color: #FF7043; 
+}
+
+.footer .featured-product img {
+    max-width: 100%;
+    height: auto;
+}
+
+.footer .featured-product h5 {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.footer .featured-product .btn {
+    background-color: #FF7043;
+    color: white;
+    border: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.footer .btn:hover {
+    background-color: #e64a19;
+}
+
+.footer .izaan{
+    padding: 10px;
+    border: none;
+    background-color: #e64a19;
+    text-decoration: none;
+    color: white;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+.footer .izaan:hover{
+    background-color: darkslategrey;
+    color: white;
+    border-bottom: 5px solid black;
+}
